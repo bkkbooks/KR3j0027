@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR3j0027/v1
+canonical_location: https://kanripo.org/bkk/KR3j0027/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 刋誤
+  date: '2015-08-24 23:20:08.939145'
+  source:
+    repository: kanripo
+    path: KR3j0027
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0027_000.yaml, hash: 'sha256:40862893892246005a4d66bf866e6e0dbcf837f9de3bbdf5a657bc4cc59d9abf'}
+  - {seq: 1, filename: KR3j0027_001.yaml, hash: 'sha256:258cacaa9209d1facac383066e81d2a6d543f570414a9ff86172068f4e895490'}
+  - {seq: 2, filename: KR3j0027_002.yaml, hash: 'sha256:6cf62b4e55e2f0ce1c0ccfcd4616a290e808e19fcb22ad662de06f8b928234fe'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0027_000.markers.yaml, hash: 'sha256:483816e9785446c94455600205c2902aadaeaca0aae019b8b8b0ac0ccb1c85eb'}
+  - {seq: 1, role: markers, filename: assets/KR3j0027_001.markers.yaml, hash: 'sha256:a8d4d9b66a8933813e7cdf6e73eaae1c63f755d609d9ff7489455ab27d0e374c'}
+  - {seq: 2, role: markers, filename: assets/KR3j0027_002.markers.yaml, hash: 'sha256:37039e4d54817225ecb0687fd8df4b4bed0319d99db4e410068c7b28b8bc4082'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0027_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 302
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3j0027_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4211
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0027_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4850
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:83d34d9c50f7bf41d114d674f774c0bac40e9b95814dd0b85e0833bf5eb6ede4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
